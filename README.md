@@ -1,3 +1,5 @@
+**English** | [हिंदी](README.hi.md)
+
 # How to Make a Medical Store Website — Free at MediSite
 
 **Add store details, pharmacist and licence details, update stock weekly and get
@@ -130,6 +132,7 @@ PTR and PTC. See [UP FSDA order](#up-fsda-order) above for sources.
 ### Is MediSite available in Hindi?
 
 Yes. The builder, dashboard and stock updater can be used in English or Hindi.
+Published store websites are currently in English.
 
 ### Is MediSite a government service?
 
