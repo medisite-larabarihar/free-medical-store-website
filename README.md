@@ -1,4 +1,4 @@
-**English** | [हिंदी](README.hi.md)
+**English** | [हिंदी](https://github.com/medisite-larabarihar/medical-store-website-kaise-banaye)
 
 # How to Make a Medical Store Website — Free at MediSite
 
