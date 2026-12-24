@@ -37,7 +37,7 @@ your own `medisite.in` address and keep it updated from one dashboard.
 - **Search and sharing:** After publishing, edit page titles and descriptions,
   add social images, and use Open Graph, X (Twitter) and pharmacy structured
   data.
-- **English or Hindi:** Use the builder and dashboard in English or Hindi.
+- **English or Hindi:** Use MediSite in English or Hindi.
 - **Android app:** Manage your website and stock from the MediSite app on Google
   Play.
 
@@ -131,12 +131,7 @@ PTR and PTC. See [UP FSDA order](#up-fsda-order) above for sources.
 
 ### Is MediSite available in Hindi?
 
-Yes. The builder, dashboard and stock updater can be used in English or Hindi.
-Published store websites are currently in English.
-
-### Is MediSite a government service?
-
-No. MediSite is an independent platform with no government affiliation.
+Yes. You can use MediSite in English or Hindi.
 
 ## Help
 
