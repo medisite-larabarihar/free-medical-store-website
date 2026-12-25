@@ -1,16 +1,16 @@
-**English** | [हिंदी](https://github.com/medisite-larabarihar/medical-store-website-kaise-banaye)
+**English** | [हिंदी](https://github.com/medisite-larabarihar/medical-store-website-kaise-banaye) | [Hinglish](https://github.com/medisite-larabarihar/medical-store-ki-website-kaise-banaye)
 
 # How to Make a Medical Store Website — Free at MediSite
 
-**Add store details, pharmacist and licence details, update stock weekly and get
-a QR code, based on FSDA requirements.**
+**Add store, pharmacist and licence details, update medicine stock and get QR
+code, as per UP FSDA requirements.**
 
-MediSite is a free website builder for independent medical stores and pharmacies
-in India. Build your website from your phone in about 2 minutes, publish it on
+MediSite is a website builder for independent medical stores and pharmacies in
+India, free during launch. Make your website from your phone in about 2 minutes, publish it on
 your own `medisite.in` address and keep it updated from one dashboard.
 
 <p>
-  <a href="https://medisite.in/create/"><img src="assets/start-button.svg" alt="Create your website, free" height="64"></a>
+  <a href="https://medisite.in/create/"><img src="assets/start-button.svg" alt="Make your website, free" height="64"></a>
   <a href="https://medisite.in/previews/default/"><img src="assets/demo-button.svg" alt="See a live demo store" height="64"></a>
   <a href="https://play.google.com/store/search?q=MediSite%20pharmacy%20website&c=apps"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="64"></a>
 </p>
@@ -22,21 +22,24 @@ your own `medisite.in` address and keep it updated from one dashboard.
 
 ## Features
 
-- **Store details:** Add your store name, address, phone, map, opening hours,
-  photos and FAQs.
-- **Pharmacist and licence information:** Add the pharmacist's name,
-  registration number and photo, plus licence details.
+- **Store details:** Name, logo, address, phone number, map and opening
+  hours, plus store photos.
+- **Pharmacist and licence:** Pharmacist name, qualification, registration
+  number and photo, plus drug licence details.
 - **Medicine stock:** Publish a searchable medicine list, add medicines one by
-  one or import a spreadsheet, and mark stock as up to date each week.
+  one or upload a CSV or Excel file, and mark stock as up to date each week.
 - **Hospital pharmacies:** Show generic name, manufacturer, PTR and PTC for each
   medicine.
-- **Counter QR code:** Download, print and share a poster that links customers
+- **QR code:** Download, print and share a counter poster that links customers
   to your store website.
+- **Order button:** Customers can call, WhatsApp, email or open your link.
+- **WhatsApp and Google Business Profile links.**
+- **Pages:** About, Contact, Terms and FAQs.
+- **Domain, hosting, security and maintenance:** All handled by MediSite.
 - **Publishing:** Choose an available `medisite.in` address, preview the site on
   mobile and desktop, and keep the same address after future edits.
 - **Search and sharing:** After publishing, edit page titles and descriptions,
-  add social images, and use Open Graph, X (Twitter) and pharmacy structured
-  data.
+  add sharing images, and use pharmacy structured data.
 - **English or Hindi:** Use MediSite in English or Hindi.
 - **Android app:** Manage your website and stock from the MediSite app on Google
   Play.
@@ -76,7 +79,7 @@ disclosure applies to hospital pharmacies, including those serving admitted
 patients without a practical alternative. Confirm the current direction for
 your store with the relevant authority. See the [UP government press note](https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_3c9436ef-2fba-4503-9d72-81340ec9eba5.pdf#page=2),
 [The Indian Express](https://indianexpress.com/article/cities/lucknow/up-government-hospital-pharmacies-prices-medicines-10909769/)
-and [The Statesman](https://www.thestatesman.com/cities/lucknow/up-fsda-launches-special-drive-for-patients-benefit-all-hospital-pharmacies-in-the-state-to-be-inspected-1503666501.html/amp).
+and [Medical Dialogues](https://medicaldialogues.in/news/industry/pharma/up-directs-hospital-pharmacies-to-display-medicine-purchase-selling-prices-launches-statewide-drive-185260).
 
 MediSite helps pharmacies publish these details and share the website through a
 counter QR code. It is a publishing tool, not a legal-certification service.
@@ -85,7 +88,7 @@ counter QR code. It is a publishing tool, not a legal-certification service.
 
 - Made for pharmacy details, licence information and stock updates.
 - Free during launch, with no announced end date.
-- Hosting and a `medisite.in` address included.
+- Domain, hosting, security and maintenance included.
 - Update your website and stock from one dashboard; your address stays the same.
 
 Paid plans may come later. Registered users will be notified by email or
@@ -119,7 +122,7 @@ MediSite hosts the website.
 ### Can I update medicine stock from my phone?
 
 Yes. Use **Update stock** in the dashboard or the Android app to add medicines,
-import a spreadsheet, mark medicines Available or Unavailable, and publish the
+upload a CSV or Excel file, mark medicines Available or Unavailable, and publish the
 updated list.
 
 ### What does the UP FSDA order ask pharmacies to publish?
@@ -140,5 +143,5 @@ Yes. You can use MediSite in English or Hindi.
 - Phone and WhatsApp: +91 78959 84430
 
 <p>
-  <a href="https://medisite.in/create/"><img src="assets/start-button.svg" alt="Create your website, free" height="64"></a>
+  <a href="https://medisite.in/create/"><img src="assets/start-button.svg" alt="Make your website, free" height="64"></a>
 </p>
