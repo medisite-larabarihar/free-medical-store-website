@@ -10,7 +10,7 @@ India, free during launch. Make your website from your phone in about 2 minutes,
 your own `medisite.in` address and keep it updated from one dashboard.
 
 <p>
-  <a href="https://medisite.in/create/"><img src="assets/start-button.svg" alt="Make your website, free" height="64"></a>
+  <a href="https://medisite.in/medical-store-website/#create"><img src="assets/start-button.svg" alt="Make your website, free" height="64"></a>
   <a href="https://medisite.in/previews/default/"><img src="assets/demo-button.svg" alt="See a live demo store" height="64"></a>
   <a href="https://play.google.com/store/search?q=MediSite%20pharmacy%20website&c=apps"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="64"></a>
 </p>
@@ -55,7 +55,7 @@ Prepare:
 
 Steps:
 
-1. Open [MediSite](https://medisite.in/create/) and sign in with Google.
+1. Open [MediSite](https://medisite.in/medical-store-website/#create) and sign in with Google.
 2. Enter your store details, hours, pharmacist and licence information.
 3. Add store photos.
 4. Review the mobile and desktop previews.
@@ -84,6 +84,17 @@ and [Medical Dialogues](https://medicaldialogues.in/news/industry/pharma/up-dire
 MediSite helps pharmacies publish these details and share the website through a
 counter QR code. It is a publishing tool, not a legal-certification service.
 
+## What happened to pharmacies that did not comply?
+
+In Lucknow, the FSDA issued notices to 13 hospital pharmacies. Licences of 9 of
+them were suspended for not following the 1 October 2026 order, as reported by
+[Navbharat Times](https://navbharattimes.indiatimes.com/state/uttar-pradesh/lucknow/fsda-notices-against-hospitals-licenses-pharmacies-suspended/articleshow/136242370.cms)
+and [Times of India](https://timesofindia.indiatimes.com/city/lucknow/fsda-suspends-licenses-of-9-hospital-pharmacies/articleshow/136232834.cms).
+
+According to [Medical Dialogues](https://medicaldialogues.in/news/industry/pharma/up-directs-hospital-pharmacies-to-display-medicine-purchase-selling-prices-launches-statewide-drive-185260),
+149 hospitals and pharmacies had started showing these prices by 2 December
+2026. The rest were given a deadline of 31 December.
+
 ## Why choose MediSite?
 
 - Made for pharmacy details, licence information and stock updates.
@@ -104,7 +115,7 @@ store details, stock information, legal notices and health-related content.
 
 ### How do I make a medical store website for free?
 
-Open [medisite.in/create](https://medisite.in/create/), sign in with Google,
+Open [medisite.in/medical-store-website](https://medisite.in/medical-store-website/#create), sign in with Google,
 enter your store, pharmacist and licence details, add photos, choose an address
 and publish. Most stores finish in a few minutes.
 
@@ -143,5 +154,5 @@ Yes. You can use MediSite in English or Hindi.
 - Phone and WhatsApp: +91 78959 84430
 
 <p>
-  <a href="https://medisite.in/create/"><img src="assets/start-button.svg" alt="Make your website, free" height="64"></a>
+  <a href="https://medisite.in/medical-store-website/#create"><img src="assets/start-button.svg" alt="Make your website, free" height="64"></a>
 </p>
