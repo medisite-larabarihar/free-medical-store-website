@@ -84,7 +84,7 @@ and [Medical Dialogues](https://medicaldialogues.in/news/industry/pharma/up-dire
 MediSite helps pharmacies publish these details and share the website through a
 counter QR code. It is a publishing tool, not a legal-certification service.
 
-## What happened to pharmacies that did not comply?
+### Action in Lucknow
 
 In Lucknow, the FSDA issued notices to 13 hospital pharmacies. Licences of 9 of
 them were suspended for not following the 1 October 2026 order, as reported by
