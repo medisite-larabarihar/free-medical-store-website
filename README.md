@@ -77,7 +77,7 @@ hospital pharmacies.
 The additional **PTR** (Price to Retailer) and **PTC** (Price to Consumer)
 disclosure applies to hospital pharmacies, including those serving admitted
 patients without a practical alternative. Confirm the current direction for
-your store with the relevant authority. See the [UP government press note](https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_3c9436ef-2fba-4503-9d72-81340ec9eba5.pdf#page=2),
+your store with the relevant authority. See [BW Healthcare World](https://www.bwhealthcareworld.com/article/up-mandates-hospitals-to-disclose-medicine-purchase-and-selling-prices-636738),
 [The Indian Express](https://indianexpress.com/article/cities/lucknow/up-government-hospital-pharmacies-prices-medicines-10909769/)
 and [Medical Dialogues](https://medicaldialogues.in/news/industry/pharma/up-directs-hospital-pharmacies-to-display-medicine-purchase-selling-prices-launches-statewide-drive-185260).
 
